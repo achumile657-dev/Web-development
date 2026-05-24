@@ -38,6 +38,7 @@ nav{
     align-items: center;
     gap: 25px;
     list-style: none;
+    margin-left: 525px;
 }
 
 .nav-list li{
@@ -55,7 +56,7 @@ transition: color 0.3s ease;
 .firstsection,
 .secondsection,
 .thirdsection{
-    height: 515px;
+    height: 525px;
     color: white;
     display: flex;
     align-items: center;
